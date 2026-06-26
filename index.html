@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>for katty</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0b0b0f;
+    color: white;
+    text-align: center;
+}
+
+/* opening */
+.opening {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    background: white;
+    color: black;
+    cursor: pointer;
+    border-radius: 20px;
+}
+
+/* sections */
+.section {
+    padding: 60px 20px;
+}
+
+/* photos */
+img {
+    width: 80%;
+    max-width: 300px;
+    margin: 20px auto;
+    border-radius: 12px;
+    display: block;
+}
+
+/* hidden letter */
+.letter {
+    display: none;
+    max-width: 600px;
+    margin: auto;
+    text-align: left;
+    line-height: 1.6;
+}
+</style>
+</head>
+
+<body>
+
+<!-- OPENING -->
+<div class="opening">
+    hey sayang.<br><br>
+    happy birthday.
+    <button onclick="start()">click me ♡</button>
+</div>
+
+<!-- SONG BUTTON -->
+<div class="section" id="main" style="display:none;">
+    <p>this isn't a gift.<br>just memories i didn't want to lose.</p>
+
+    <a href="https://www.youtube.com/results?search_query=don%27t+let+me+go+cigarettes+after+sex" target="_blank">
+        <button>play our song ♫</button>
+    </a>
+
+    <!-- PHOTOS -->
+    <div class="section">
+        <img src="photo2.jpg">
+        <p>where it all started.</p>
+
+        <img src="photo12.jpg">
+        <p>my favourite hiking w you.</p>
+
+        <img src="photo5.jpg">
+        <p>i'd relive this moment in a heartbeat.</p>
+
+        <img src="photo7.jpg">
+        <p>you looked so handsome here.</p>
+
+        <img src="photo3.jpg">
+        <p>two of my favorite people in one frame.</p>
+
+        <img src="photo1.jpg">
+        <p> our candle light dinner, will always be my favourite.</p>
+
+        <img src="photo4.jpg">
+        <p>my favourite coincidence.</p>
+
+        <img src="photo9.jpg">
+        <p>this picture feels like home.</p>
+
+        <img src="photo6.jpg">
+        <p>one of those moments i wish i could visit again.</p>
+
+        <img src="photo11.jpg">
+        <p>my favourite driver and i love being ur passenger princess.</p>
+
+        <img src="photo10.jpg">
+        <p>some endings still feel soft in my memory.</p>
+      
+        <img src="photo8.jpg">
+        <p>i'm glad it was you.</p>
+        </div>
+
+    <!-- LETTER BUTTON -->
+    <button onclick="document.getElementById('letter').style.display='block'">
+        one last thing, sayang...
+    </button>
+
+    <!-- LETTER -->
+    <div class="letter" id="letter">
+        <h2>happy birthday sayang</h2>
+
+        <p>
+        i don't really know how to start this, so i'll just be honest.<br><br>
+
+        you were one of the most beautiful parts of my life.<br><br>
+
+        even though things didn't work out between us, i will always be grateful for everything we shared.<br><br>
+
+        i still see little things that remind me of you sometimes.<br>
+        and i just smile, because those memories were real and they mattered to me.<br><br>
+
+        i hope you're happy now.<br>
+        i hope life is kind to you.<br>
+        i hope you are surrounded by love.<br><br>
+
+        today isn't about us.<br>
+        it's about you.<br><br>
+
+        happy birthday, sayang.<br><br>
+
+        - baby
+        </p>
+
+        <h3 style="text-align:center;">thank you for loving me, katty. ♡</h3>
+    </div>
+
+</div>
+
+<script>
+function start() {
+    document.querySelector('.opening').style.display = 'none';
+    document.getElementById('main').style.display = 'block';
+}
+</script>
+
+</body>
+</html>
